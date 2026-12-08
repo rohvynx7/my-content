@@ -1,0 +1,10 @@
+{
+  "devlogs": { "enabled": true },
+  "projects": {
+    "enabled": true,
+    "repositories": []
+  },
+  "renders": { "enabled": true },
+  "research": { "enabled": true },
+  "writings": { "enabled": true }
+}
