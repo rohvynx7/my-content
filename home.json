@@ -1,0 +1,42 @@
+{
+  "role": "Student / Builder",
+  "tagline": "I build websites, games and 3D stuff.",
+  "about": [
+    "I'm Rohit Karki, a student developer working in **Python**, **HTML**, **CSS** and **JavaScript**. My focus is frontend: clean, fast, responsive websites.",
+    "Outside the web, I build games in **Godot** and **Roblox Studio**, and I'm a full **Blender** artist, from props to environments."
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:rohzynx67@gmail.com"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/roh_vynx7"
+    }
+  ],
+  "stack": [
+    {
+      "label": "Languages",
+      "items": [
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "label": "Game engines",
+      "items": [
+        "Godot",
+        "Roblox Studio"
+      ]
+    },
+    {
+      "label": "3D",
+      "items": [
+        "Blender"
+      ]
+    }
+  ]
+}
