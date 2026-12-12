@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "blinkimg",
+    "title": "BlinkImg",
+    "date": "2026-12-12",
+    "tags": [
+      "rust",
+      "windows",
+      "app"
+    ],
+    "body": "A small, quick photo viewer for Windows, written in Rust. It opens pictures and does nothing else: no editing, no account.\n\n[Download BlinkImg for Windows](https://github.com/rohvynx7/BlinkImg/releases/latest/download/BlinkImg-Setup.exe) or get the [portable zip](https://github.com/rohvynx7/BlinkImg/releases/latest/download/BlinkImg-portable.zip) if you don't want to install it.\n\nWindows may say \"Windows protected your PC\" because the app isn't code-signed. Click More info, then Run anyway.\n\nIt opens JPG, PNG, WebP, GIF, BMP, TIFF, AVIF and HEIC. Select a bunch of photos and they open together as a grid.",
+    "url": "https://github.com/rohvynx7/BlinkImg"
+  }
+]
