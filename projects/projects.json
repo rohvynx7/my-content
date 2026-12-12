@@ -8,7 +8,7 @@
       "windows",
       "app"
     ],
-    "body": "BlinkImg is a free app that shows your photos on Windows, fast.\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\nYou just want to see a photo. Instead you wait, and opening a lot of them is worse.\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\nBlinkImg opens it right away. Pick a hundred photos and see them all in one window.\n[Download for Windows](https://github.com/rohvynx7/BlinkImg/releases/latest/download/BlinkImg-Setup.exe)\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\nOne large photo, on my laptop:\nBlinkImg 0.15 s\nFastView 0.19 s\nJPEGView 0.27 s\nIrfanView 0.29 s\nqView 0.39 s\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\nDownload it and open the file. If Windows warns you, click More info, then Run anyway.\nThen right-click a photo, choose Open with, then BlinkImg.\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n[GitHub](https://github.com/rohvynx7/BlinkImg) \u00b7 [Zip version](https://github.com/rohvynx7/BlinkImg/releases/latest/download/BlinkImg-portable.zip) \u00b7 [X](https://x.com/roh_vynx7)",
+    "body": "I got tired of waiting for my own photos to open, so I made BlinkImg.\n\nIt's a free photo viewer for Windows. Double-click a picture and it's there. Select a hundred and they all open in one window. No sign-up, no clutter, nothing to learn.\n\n[Download BlinkImg](https://github.com/rohvynx7/BlinkImg/releases/latest/download/BlinkImg-Setup.exe)\n\nIf Windows shows a warning when you open it, click More info, then Run anyway.\n\nThe code is on [GitHub](https://github.com/rohvynx7/BlinkImg).",
     "url": "https://github.com/rohvynx7/BlinkImg"
   }
 ]
