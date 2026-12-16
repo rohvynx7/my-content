@@ -3,28 +3,54 @@
     "slug": "40-likes-and-whats-next",
     "title": "40 likes, and what's next",
     "date": "2026-12-16",
-    "tags": ["youtube", "blender", "roblox", "game dev", "3d"],
-    "body": "Yooo, quick one...!! My latest YouTube Short just passed 40 likes. Thank you so much to everyone who watched...!!!\n\nHere's what's coming next:\n\n1. I'm working on a Blender project right now. It will be done soon...!\n2. I'm making a game in Roblox again, but this time it's going to be BIG.\n3. I'll also be making Blender renders from random words I find, and I'll model each one in under 30 minutes. So you might wanna watch out for it...!!\n\nAlso, likes and comments are live on this site now. Try them on this log...!!"
+    "tags": [
+      "youtube",
+      "blender",
+      "roblox",
+      "game dev",
+      "3d"
+    ],
+    "body": "Yooo, quick one...!! My latest YouTube Short just passed 40 likes. \n\n\nHere's what's coming next:\n\n1. I'm working on a Blender project right now. It will be done soon...!\n2. I'm making a game in Roblox again, but this time it's going to be BIG.\n\n\nAlso, likes and comments are live on this site now. Try them if you want to."
   },
   {
     "slug": "shipped-stuff-found-clients-started-posting",
     "title": "Shipped stuff, found clients, started posting",
     "date": "2026-12-13",
-    "tags": ["blinkimg", "roblox", "game dev", "clients", "website", "youtube", "instagram", "x", "3d"],
+    "tags": [
+      "blinkimg",
+      "roblox",
+      "game dev",
+      "clients",
+      "website",
+      "youtube",
+      "instagram",
+      "x",
+      "3d"
+    ],
     "body": "Brooo, I have done SO much...!!\n\nFirst, I made a new GitHub repo: [BlinkImg](https://github.com/rohvynx7/BlinkImg) !! It's an image viewer for Windows that opens your pictures faster than the normal Windows one, and even other competitors....!!\n\nI also built my 2nd game in Roblox: [Orbit Hop](https://www.roblox.com/games/88294805400200/Orbit-Hop)...!\n\nOn the website side, I found 3 potential clients. I made a demo for one of them. He has put it on wait for now, so we'll see what happens.\n\nSpeaking of websites, this one got a full makeover...!! There's a moon over the sea on the home page now, and in light mode it turns into a sun. And every log shows the real moon from that day.\n\nPlus, I've started posting on [YouTube](https://youtube.com/shorts/0mxs6pl4Qs0), [Insta](https://www.instagram.com/rohzynx7/) and [X](https://x.com/roh_vynx7)...!!!\n\n(Also, I'm still working on making AI better at 3D stuff.....!)"
   },
   {
     "slug": "roblox-game-x-research",
     "title": "A lot happened today",
     "date": "2026-12-09",
-    "tags": ["roblox", "game dev", "x", "research", "website"],
+    "tags": [
+      "roblox",
+      "game dev",
+      "x",
+      "research",
+      "website"
+    ],
     "body": "Hi, so today I did a lot. For like a week I haven't gone anywhere from home.\n\nToday I started making a game in [Roblox](https://www.roblox.com/users/12139355853/profile). It's bad, but it's the first version and it was very easy to make. Now I'll keep improving it...!!\n\nAlso, today I joined [X](https://x.com/roh_vynx7). Yeehh! I started following Theo too, if you don't know him: [t3.gg](https://t3.gg/)\n\nAnd today I'm starting a project on why LLMs suck at 3D and 2D, and how I think I can make it better...!! It will soon be in Research and also in Writings...!!!\n\nAnd yes, even Blender projects will be coming soon...!!\n\nThe writing part is kind of slow for me, maybe a month or two. For Blender, I was working on a game with my friends, and I'll be showing it soon...!!!\n\nYeah, that's it. I made a lot of changes to the website too...\n\nNow I'm going to do some research..."
   },
   {
     "slug": "portfolio-v1",
     "title": "The Beginning of Something... Maybe?",
     "date": "2026-12-08",
-    "tags": ["personal site", "minecraft", "idea"],
+    "tags": [
+      "personal site",
+      "minecraft",
+      "idea"
+    ],
     "body": "Yooo, what's up!?\n\nUmm, so my name is Rohit (I know you probably know that by now). I honestly don't know what to say...!!\n\nOh yeah! Today I started working on this site and created its GitHub repository. In my mind, I feel like I'll make this one of the best personal websites out there lol. That's why I'm keeping the code public!\n\nBut here's the thing: I don't want people going through my code and messing with all my yaps. So I decided to keep my personal content separate from the actual website code.\n\nAnyway, I'm going to sleep now while watching:\n\nProtecting the Tomb of the Minecraft Mafia — FlameFrags\nhttps://youtu.be/XbNyc7Azh7A\n\nDUDE, HE IS SO GOOD OMG.\n\nAnd I just got an idea... Who the hell would want to read through all these DevLogs? I should probably add a new feature. Maybe sorting or filtering using tags or keywords, so you can find exactly where I talk about something!\n\nYeah, that's it. I'll probably work on that tomorrow.\n\nAlso, I'll see how this DevLog actually renders on my website. If I don't like how it looks, I'll change a few things tomorrow.\n\nOkay, bye bye...!!"
   }
 ]
