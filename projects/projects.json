@@ -1,5 +1,16 @@
 [
   {
+    "slug": "whichmodel",
+    "title": "WhichModel: know which Claude model is worth it",
+    "date": "2026-12-16",
+    "tags": [
+      "claude-code",
+      "plugin",
+      "javascript"
+    ],
+    "body": "WhichModel is a free plugin for Claude Code that tells you which model is worth it before you hit enter.\n\nEvery time I started a task I had the same question: does this need Opus, or would Sonnet do the same job for less? There was no real answer, only guesses. So I built one.\n\nWhichModel quietly notes what each run costs and which model did it. When you reply something like \"kept it, thanks\" or \"that broke everything\", it marks the run as kept or not kept. No buttons, no forms. You just talk like you normally do.\n\nOnce a kind of task has enough data, a short tip shows up right in your chat: which model people actually keep for it, and what it usually costs.\n\n# Your code stays yours\n\nWhichModel never saves your code, your messages or your file names. It reads your reply in memory, keeps only \"kept\" or \"not kept\", and forgets the rest. Sharing to the public leaderboard is off until you turn it on, and even then only outcomes and costs are sent.\n\n# Install\n\nOpen Claude Code and paste:\n\n`/plugin install whichmodel --marketplace rohvynx7/whichmodel`\n\nRestart Claude Code once and it's on. You also get a small panel in your browser that shows every run, what it cost, and what you could have saved.\n\n[Visit WhichModel](https://whichmodel.netlify.app)\n\nIt is free, open source and not made by Anthropic. You can read the code, report a problem or follow updates on [GitHub](https://github.com/rohvynx7/whichmodel)."
+  },
+  {
     "slug": "blinkimg",
     "title": "BlinkImg: a fast photo viewer for Windows",
     "date": "2026-12-12",
